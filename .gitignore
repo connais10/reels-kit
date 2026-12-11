@@ -1,0 +1,7 @@
+node_modules/
+out/
+whisper.cpp/
+.venv/
+reels/
+tools/matte
+*.webm

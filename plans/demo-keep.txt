@@ -1,0 +1,7 @@
+# good take of each line, raw seconds (the false start at 3.3-5.1 is left out)
+0.00 1.75 hook
+6.00 9.70 habit 1
+10.85 13.70 habit 2
+15.10 17.40 habit 3
+18.50 20.10 note
+21.40 22.39 cta
